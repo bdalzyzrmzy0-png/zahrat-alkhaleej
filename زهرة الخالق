@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الاحترافي</title>
+    <style>
+        /* تنسيقات CSS لجعل الموقع جميلاً */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 0;
+            background: #e8ecef;
+            margin-bottom: 20px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>أهلاً بك في منصتي الي بيع البخور</h1>
+    </header>
+
+    <nav>
+        <a href="#">متوفر من ساعة 12 ظهر الى ساعة 10 ليلا</a>
+        <a href="#">موقعنا في المدينة المنورة</a>
+        <a hre     f="#">بخور عالي جودة </a>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <h2>مرحباً بك في موقع زهرة الخليج الي بيع البخور</h2>
+            <p>الي عرض صور النتج يرجى تواصل واتساب .</p>
+            <button onclick="showAlert()">ا0569602560</button>
+        </section>
+
+        <section>
+            <h3>عن الموقع</h3>
+            <p>ستجد كل شيء مناسب لك.</p>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة منتج عالي جودة &copy; 2025</p>
+    </div>
+
+    <script>
+        // كود JavaScript بسيط لإضافة تفاعل
+        function showAlert() {
+            alert("<h3>صورة من الويب:</h3>
+<img src="https://via.placeholder.com/300x150" alt="صورة تجريبية من الإنترنت">
+
+<br>
+
+<h3>صورة من جهازي:</h3>
+<img src="logo.png" alt="شعار الموقع" width="200">.");
+        }
+    </script>
+
+</body>
+</html>
